@@ -59,6 +59,11 @@ export function ProjectCard({ project }: ProjectCardProps) {
               NEW
             </span>
           )}
+          {project.status === "archived" && (
+            <span className="font-mono text-[10px] font-bold tracking-widest text-zinc-400 border border-zinc-600/50 px-1.5 py-0.5 rounded-sm">
+              PAUSED
+            </span>
+          )}
         </h3>
         <StatusDot status={project.status} label={project.statusLabel} />
       </div>

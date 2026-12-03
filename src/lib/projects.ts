@@ -76,16 +76,14 @@ export const projects: Project[] = [
     slug: "shopi-pulse",
     number: "06",
     title: "SHOPI PULSE",
-    isNew: true,
-    status: "live",
-    statusLabel: "● LIVE — Embedded Shopify App (Production + Staging)",
+    status: "archived",
+    statusLabel: "● ARCHIVED — Embedded Shopify App (Offline)",
     hook: "Shopify store optimization platform embedded in the Shopify admin — an AI agent orchestrator reads live store data through the Admin API and executes changes (pricing, inventory, product content) behind tier-gated human-approval guardrails. Cookieless token-exchange auth: the store itself is the identity.",
     image: "/img/shopi-pulse-main-dashboard.png",
     techStack: ["NestJS", "Next.js", "App Bridge", "Prisma", "PostgreSQL", "Redis", "Turborepo", "Shopify API", "Claude / OpenRouter"],
     metrics: "embedded App Bridge v4 · 31 AI agent tools · native Shopify billing tiers · SSE streaming agent loop",
     links: {
       caseStudy: "/projects/shopi-pulse",
-      live: "https://app.pulse-ai.uk",
     },
   },
   {

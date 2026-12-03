@@ -2,7 +2,7 @@ export interface Project {
   slug: string;
   number: string;
   title: string;
-  status: "live" | "thesis" | "experimental" | "private" | "contribution";
+  status: "live" | "thesis" | "experimental" | "private" | "contribution" | "archived";
   statusLabel: string;
   hook: string;
   isNew?: boolean;

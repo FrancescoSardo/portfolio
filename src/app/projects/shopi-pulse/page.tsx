@@ -41,8 +41,8 @@ export default function ShopiPulsePage() {
   return (
     <CaseStudyLayout
       title="Shopi Pulse"
-      statusLabel="● LIVE — Embedded Shopify App (Production + Staging)"
-      statusColor="text-emerald-400 border-emerald-400/30"
+      statusLabel="● ARCHIVED — Embedded Shopify App (Offline)"
+      statusColor="text-zinc-400 border-zinc-600/40"
       tagline="Shopify store optimization platform embedded directly in the Shopify admin: an AI agent reads live store data through the Admin API, reasons over multi-step tool calls, and executes changes (pricing, inventory, product content) behind tier-gated human-in-the-loop approvals. No login screen — the store itself is the identity."
       techStack={["NestJS", "Next.js", "App Bridge", "Prisma", "PostgreSQL", "Redis", "Turborepo", "Shopify API", "Claude / OpenRouter"]}
       metrics={METRICS}
@@ -185,16 +185,6 @@ export default function ShopiPulsePage() {
         </p>
       </section>
 
-      <section className="flex flex-wrap gap-3 pt-4 border-t border-zinc-900">
-        <a
-          href="https://app.pulse-ai.uk"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-mono text-xs border border-zinc-700 text-zinc-400 px-4 py-2 hover:border-zinc-500 hover:text-zinc-200 transition-colors"
-        >
-          app.pulse-ai.uk ↗
-        </a>
-      </section>
     </CaseStudyLayout>
   );
 }
