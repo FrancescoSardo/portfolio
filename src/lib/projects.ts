@@ -113,6 +113,21 @@ export const projects: Project[] = [
       caseStudy: "/projects/inference-engine",
     },
   },
+  {
+    slug: "pmc",
+    number: "09",
+    title: "PMC",
+    status: "live",
+    statusLabel: "● LIVE — Freelance Client Website",
+    hook: "Freelance website for PMC, an Italian management and technical consulting firm founded in 1986 with offices in Torino and Imperia. React 19 + Vite app prerendered to static HTML per route, deployed on Vercel, with a contact form handled by a serverless function that checks Cloudflare Turnstile and sends mail through Resend.",
+    image: "/img/pmc-home-light.png",
+    techStack: ["React 19", "Vite", "JavaScript", "Vercel Functions", "Cloudflare Turnstile", "Resend", "sharp"],
+    metrics: "5 prerendered routes · sitemap.xml + robots.txt · light/dark theme · 4 anti-spam layers · Italian content",
+    links: {
+      caseStudy: "/projects/pmc",
+      live: "https://www.pmc.world",
+    },
+  },
 ];
 
 export function getProject(slug: string): Project | undefined {
