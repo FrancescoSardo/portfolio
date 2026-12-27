@@ -21,6 +21,13 @@ const CERTS = [
     image: "/img/cert-claude-code.png",
   },
   {
+    title: "AI Fluency: Framework and Foundations",
+    issuer: "Anthropic",
+    year: "2026",
+    href: "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+    image: "/img/cert-ai-fluency.png",
+  },
+  {
     title: "micro1 AI Interview",
     issuer: "micro1",
     year: "2026",
