@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { stagger, fadeUp } from "@/lib/motion";
@@ -10,12 +11,20 @@ const CERTS = [
     issuer: "Anthropic",
     year: "2026",
     href: "https://anthropic.skilljar.com/claude-with-the-anthropic-api",
+    image: "/img/cert-claude-api.png",
   },
   {
-    title: "Claude in Action",
+    title: "Claude Code in Action",
     issuer: "Anthropic",
     year: "2026",
     href: "https://anthropic.skilljar.com/claude-code-in-action",
+    image: "/img/cert-claude-code.png",
+  },
+  {
+    title: "micro1 AI Interview",
+    issuer: "micro1",
+    year: "2026",
+    image: "/img/cert-micro1.jpg",
   },
 ];
 
@@ -37,8 +46,15 @@ export function Certifications() {
             <motion.div
               key={cert.title}
               variants={fadeUp}
-              className="border border-zinc-800 bg-zinc-900/30 p-5 flex flex-col gap-3 min-w-[260px] hover:border-amber-400/30 transition-colors duration-300"
+              className="border border-zinc-800 bg-zinc-900/30 p-5 flex flex-col gap-3 w-[280px] hover:border-amber-400/30 transition-colors duration-300"
             >
+              <Image
+                src={cert.image}
+                alt={`${cert.title} certificate`}
+                width={240}
+                height={164}
+                className="w-full aspect-[22/15] object-cover"
+              />
               <div className="flex items-center justify-between">
                 <span className="font-mono text-xs text-amber-400">{cert.issuer}</span>
                 <span className="font-mono text-xs text-zinc-600">{cert.year}</span>
